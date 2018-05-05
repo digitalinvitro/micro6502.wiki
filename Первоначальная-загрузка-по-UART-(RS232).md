@@ -3,4 +3,5 @@
 Готовый образ, например файл с monitor.bin, передается как бинарный файл в режиме 115200 бод 1 стоп-бит (см. рис.1). В качестве терминала рекомендуется использовать TeraTerm как наиболее удобный в настройке инструмент. Сразу же после загрузки 256 байт, устройство переходит в режим готовности, активен светодиодный индикатор "ПУСК". В этом режиме процессор исполняет загруженный образ и модуль micro6502 готов к диалогу с пользователем.
 Перевод модуля micro6502 в режим первоначальной загрузки по UART, производится нажатием кнопки REBOOT, на тыльной стороне модуля.
 
-![рис.1](https://github.com/digitalinvitro/micro6502/tree/master/pic/booting.jpg)
+<img src="https://github.com/digitalinvitro/micro6502/raw/master/pic/load_bin_menu.jpg" width="300" height="200" />
+<img src="https://github.com/digitalinvitro/micro6502/raw/master/pic/booting.jpg" width="680" height="530" />
