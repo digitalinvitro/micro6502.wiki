@@ -12,6 +12,7 @@
 4. Завершив считывание последнего бита с порта джойстика, линию P0 переводят в состояние "1".
 
 <img src="https://github.com/digitalinvitro/micro6502/raw/master/pic/board.jpg" width="500" height="600" />
+<img src="https://github.com/digitalinvitro/micro6502/raw/master/pic/shema_2561f6.jpg" width="300" height="300" />
 
 Ссылочный материал:
 1. [Описание работы джойстика Денди](https://geektimes.com/post/258106/)
