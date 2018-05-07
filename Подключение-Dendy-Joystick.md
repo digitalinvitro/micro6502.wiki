@@ -6,7 +6,7 @@
 </tt>
 
 
-
+<img src="https://github.com/digitalinvitro/micro6502/raw/master/pic/r1.jpg" width="300" height="300" />
 
 
 
