@@ -5,5 +5,5 @@
 <p>Перевод модуля micro6502 в режим первоначальной загрузки по UART, осуществляется нажатием кнопки REBOOT, на тыльной стороне модуля. После этого питание с процессора и мезонинных плат расширения снимается, конечный автомат в CPLD переходит в состояние "ожидание данных с UART RX".</p>
 
 <img src="https://github.com/digitalinvitro/micro6502/raw/master/pic/load_bin_menu.jpg" width="300" height="300" />
-<img src="https://github.com/digitalinvitro/micro6502/raw/master/pic/boot.jpg" width="440" height="330" />
+<img src="https://github.com/digitalinvitro/micro6502/raw/master/pic/boot.jpg" width="540" height="430" />
 <p>Рис.1. TeraTerm - первоначальная загрузка.</p>
